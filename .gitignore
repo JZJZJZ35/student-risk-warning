@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 训练生成的模型文件
+*.pkl
+
+# 运行生成的 Excel 结果文件
+student_risk_prediction_results*.xlsx
+
+# PPT 中间素材和截图
+ppt_visual_plan*.png
+screenshot_page*.png
+*_rounded.png
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
